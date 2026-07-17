@@ -1,0 +1,7 @@
+body { background: #09090b; color: white; display: flex; justify-content: center; align-items: center; height: 100vh; font-family: sans-serif; }
+.panel { background: rgba(24, 24, 27, 0.9); padding: 40px; border-radius: 16px; border: 1px solid #333; width: 400px; text-align: center; }
+input { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #444; background: #000; color: white; margin: 15px 0; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background: #9d4edd; border: none; color: white; border-radius: 8px; cursor: pointer; }
+#terminal-view { width: 95vw; height: 90vh; text-align: left; }
+#terminal-mount { width: 100%; height: 100%; }
+.hidden { display: none; }

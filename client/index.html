@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>SSH Studio Remote</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.css" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div id="auth-view" class="panel">
+        <h1>SSH Studio Tunnel</h1>
+        <p>請輸入遠端電腦顯示的配對碼：</p>
+        <input type="text" id="pairing-code" placeholder="A1B2C3" style="text-transform:uppercase;">
+        <button id="connect-btn">請求連線</button>
+        <div id="status-msg"></div>
+    </div>
+    <div id="terminal-view" class="panel hidden">
+        <div id="terminal-mount"></div>
+    </div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xterm@5.3.0/lib/xterm.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
